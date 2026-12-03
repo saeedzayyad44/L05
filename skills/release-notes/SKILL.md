@@ -10,7 +10,7 @@ Rules:
   not how the code changed (no "or changed to and").
 - One short line per change, starting with a verb (Added, Changed, Fixed).
 - Group the lines in sections: Added, Changed, Fixed. Skip empty sections.
-- Leave out changes that don't affect users, like tests or review fixes.
+- Leave out changes that don't affect users, like tests, skills or review fixes.
 - Do not invent changes that are not in the Pull Requests.
 
 Answer only in this format, in Markdown:
